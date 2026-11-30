@@ -87,6 +87,14 @@ background-image:radial-gradient(rgba(14,19,48,.18) 1.5px,transparent 1.5px);bac
 .proof li{border:2px solid var(--ink);border-radius:16px;padding:18px 20px;background:#fff;box-shadow:5px 5px 0 var(--ink)}
 .proof li:nth-child(2){background:var(--pink)}.proof li:nth-child(3){background:var(--gold)}
 .proof strong{display:block;font:800 1.3rem/1.2 var(--d);letter-spacing:-.02em}
+/* achievements */
+.ach{padding-block:clamp(56px,8vw,96px)}
+.ach .sh{margin-bottom:28px}
+@media(min-width:760px){.ach ul{grid-template-columns:repeat(2,1fr)}}
+.ach li{padding:24px 26px}
+.ach li:nth-child(1){background:var(--gold)}.ach li:nth-child(2){background:var(--pink)}
+.ach small{display:block;font-weight:600;color:var(--ink);opacity:.75;margin-bottom:6px}
+.ach p{margin-top:8px}
 /* sections */
 .sec{padding-block:clamp(64px,9vw,112px)}
 .sh{margin-bottom:clamp(30px,5vw,52px);display:grid;gap:16px}
@@ -138,7 +146,11 @@ background-image:radial-gradient(rgba(14,19,48,.18) 1.5px,transparent 1.5px);bac
 /* about */
 .about{background:#fff;border-block:2px solid var(--ink)}
 .ag{display:grid;gap:56px}@media(min-width:900px){.ag{grid-template-columns:1.4fr 1fr;gap:80px}}
-.sk{display:grid;gap:24px}@media(min-width:640px){.sk{grid-template-columns:1fr 1fr}}
+.ag .lede{margin-bottom:34px}
+.str{display:grid;gap:16px}@media(min-width:640px){.str{grid-template-columns:repeat(3,1fr)}}
+.str article{border:2px solid var(--ink);border-radius:16px;padding:18px 20px;box-shadow:5px 5px 0 var(--ink)}
+.str article:nth-child(1){background:var(--gold)}.str article:nth-child(2){background:var(--pink)}.str article:nth-child(3){background:var(--paper)}
+.str b{display:block;font:800 1.3rem/1.2 var(--d);letter-spacing:-.02em;margin-bottom:6px}.str p{font-size:.98rem}
 .sk h3,.edu h3{font:800 1.25rem var(--d);letter-spacing:-.02em;margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span:nth-child(3n+1){background:var(--gold)}.chips span:nth-child(3n+2){background:var(--pink)}
@@ -182,11 +194,11 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding-block:40px 28px
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top">Sakshi Shah</a>
-    <ul class="links"><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#about">Skills</a></li></ul>
+    <ul class="links"><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#about">Strengths</a></li></ul>
     <a class="btn solid cta" href="#contact">Hire me</a>
     <button class="mb" id="mb" aria-expanded="false" aria-controls="mm">Menu</button>
   </div>
-  <nav id="mm" aria-label="Mobile"><ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#about">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <nav id="mm" aria-label="Mobile"><ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#about">Strengths</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </header>
 
 <main id="main">
@@ -303,23 +315,35 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding-block:40px 28px
     <div class="sh"><h2 class="h2">Where I've worked and led</h2></div>
     <ol class="tl">
       <li class="now"><p class="when"><b>Now</b>Current</p><h3>Vice President and Editorial Director</h3><p class="org">Rotaract Club of Northern Suburbs (RCNS)</p><ul><li>Vice president of the club.</li><li>Led editorial work for two consecutive years (2024 to 2026).</li></ul></li>
+      <li><p class="when">November 2026</p><h3>Machine Learning Intern</h3><p class="org">InAmigos Foundation</p><ul><li>Completed a two-week Machine Learning internship (6 to 19 November 2026).</li><li>Recognised with a Certificate of Appreciation for dedicated efforts and valuable contributions.</li></ul></li>
+      <li><p class="when">September 2026</p><h3>Campus Ambassador, Marketing</h3><p class="org">MyCaptain (by Imarticus Learning)</p><ul><li>Completed the Campus Ambassador Program in Marketing and received a Certificate of Achievement.</li></ul></li>
       <li><p class="when">June 2026</p><h3>Web Development Intern</h3><p class="org">CodSoft</p><ul><li>Built and improved web features on real-world industry projects.</li><li>Learned how professional teams plan, build and review together.</li></ul></li>
       <li><p class="when">First year of college</p><h3>Marketing volunteer</h3><p class="org">Ignite Club</p></li>
     </ol>
   </div>
 </section>
 
+<section class="proof ach" id="achievements" aria-label="Achievements">
+  <div class="wrap">
+    <div class="sh"><h2 class="h2">Achievements</h2></div>
+    <ul>
+      <li><small>InAmigos Foundation, November 2026</small><strong>Certificate of Appreciation</strong><p>Recognised for dedicated efforts and valuable contributions during my Machine Learning internship, reflecting a strong sense of responsibility and commitment.</p></li>
+      <li><small>MyCaptain, September 2026</small><strong>Certificate of Achievement</strong><p>Recognised for dedication and hard work in completing the Campus Ambassador Program in Marketing.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section class="sec about" id="about">
   <div class="wrap ag">
     <div>
-      <h2 class="h2" style="margin-bottom:34px">What I work with</h2>
-      <div class="sk">
-        <div><h3>Build</h3><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>Python</span><span>Java (basics)</span><span>Responsive design</span></div></div>
-        <div><h3>Data</h3><div class="chips"><span>SQL</span><span>MySQL</span><span>SQLite</span></div></div>
-        <div><h3>Testing</h3><div class="chips"><span>Software testing</span><span>Bug reporting</span></div></div>
-        <div><h3>Tools</h3><div class="chips"><span>Git</span><span>VS Code</span><span>Tkinter</span><span>MS Office</span></div></div>
-        <div style="grid-column:1/-1"><h3>How I work</h3><div class="chips"><span>Problem-solving</span><span>Attention to detail</span><span>Teamwork</span><span>Communication</span><span>Time management</span><span>Quick learner</span></div></div>
+      <h2 class="h2" style="margin-bottom:18px">Adaptable to anything. A quick learner.</h2>
+      <p class="lede">Give me a new tool, a new domain or a new team. I learn it quickly and make it work for you.</p>
+      <div class="str">
+        <article><b>Learns fast</b><p>From web development to machine learning to marketing, I get up to speed quickly and deliver real work, not just coursework.</p></article>
+        <article><b>Fits any team</b><p>I have led a club as Vice President, worked inside industry teams as an intern and volunteered in marketing. I adjust to the people and the pace.</p></article>
+        <article><b>Careful by habit</b><p>I test every page at different screen sizes before it ships, so what you get has already been checked.</p></article>
       </div>
+      <div class="chips" style="margin-top:28px"><span>Adaptable to anything</span><span>Quick learner</span><span>Problem-solving</span><span>Attention to detail</span><span>Teamwork</span><span>Communication</span><span>Time management</span></div>
     </div>
     <div class="edu">
       <h2 class="h2" style="margin-bottom:34px">Education</h2>
